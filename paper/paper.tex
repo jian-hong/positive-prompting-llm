@@ -54,6 +54,12 @@ We run a small, fully reproducible, paired experiment that puts six common frami
 
 \section{Method}\label{sec:method}
 \paragraph{Items.} We drew 120 problems from the GSM8K test set~\citep{cobbe2021gsm8k} and 80 questions from the MMLU test set~\citep{hendrycks2020mmlu} with a fixed seed (42). The MMLU sample came from five contiguous 100-row blocks of the combined test split, so it covers six subjects (abstract algebra 18, professional law 17, moral scenarios 17, high-school world history 14, high-school chemistry 13, human aging 1). Item indices are released.
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{architecture.pdf}
+  \caption{Overview of the experiment. The same 200 items (120 GSM8K, 80 MMLU) are wrapped in seven prompt framings and answered by three models through their APIs with greedy decoding. All 4{,}200 raw responses are logged and graded automatically, and each framing is compared with the neutral prompt on the same items using paired tests.}
+  \label{fig:arch}
+\end{figure}
 \paragraph{Framings.} Each framing adds a fixed prefix and/or suffix around the same question and the same answer-format instruction (\cref{tab:framings}; full templates in \cref{app:prompts}). The \fr{emotional} suffix is EmotionPrompt's ``This is very important to my career''~\citep{li2023emotionprompt}; the \fr{tip} follows the tipping principle of \citet{bsharat2023principled}.
 \begin{table}[t]
 \caption{The seven framings. Text in a prefix comes before the question; a suffix comes after the format instruction.}
