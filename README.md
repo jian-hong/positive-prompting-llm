@@ -2,7 +2,7 @@
 
 **Jian Hong (Gerald) Oo**, AI Engineer, Ascend AI FAE, Huawei International (oojianhongg@gmail.com)
 
-Preprint: DOI_PLACEHOLDER
+Preprint PDF: [paper/paper.pdf](paper/paper.pdf) (GitHub release: https://github.com/jian-hong/positive-prompting-llm/releases)
 
 We test six psychological prompt framings (positive encouragement, emotional stakes such as "This is very important to my career", polite, rude, a tip, and a threat) against a neutral prompt on 200 items (120 GSM8K + 80 MMLU) and three current models (Claude Haiku 4.5, Qwen4-35B-A3B, Nemotron-3.5-Bolt-E4B): 4,200 logged responses, temperature 0, paired design. No framing changed accuracy detectably (pooled differences within about ±1 pp of neutral; no test significant after Holm correction), but framing reliably changed response length: encouragement lengthened answers by 5–12%, rudeness shortened two models' answers by 7–13%.
 
@@ -33,7 +33,7 @@ GSM8K (Cobbe et al., 2021), MIT licence; MMLU (Hendrycks et al., 2021), MIT lice
       title  = {Be Nice, Be Rude, or Just Ask? Prompt Framing Changes How Much LLMs Write, Not How Often They Are Right},
       author = {Oo, Jian Hong (Gerald)},
       year   = {2026},
-      doi    = {DOI_ONLY_PLACEHOLDER},
+      url    = {https://github.com/jian-hong/positive-prompting-llm},
       note   = {Preprint}
     }
 
