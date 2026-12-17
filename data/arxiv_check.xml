@@ -1,0 +1,1259 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/V5H5E20xzpIJL+/4BkQ4ZSHJ3N4</id>
+  <title>arXiv Query: search_query=&amp;id_list=2307.11760,2402.14531,2312.16171,2405.02814,2402.10949,2401.03729,2310.11324,2205.11916,2110.14168,2009.03300,2201.11903,2503.19786,2510.04950,2508.00614&amp;start=0&amp;max_results=20</title>
+  <updated>2026-12-17T01:06:11Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=20&amp;id_list=2307.11760,2402.14531,2312.16171,2405.02814,2402.10949,2401.03729,2310.11324,2205.11916,2110.14168,2009.03300,2201.11903,2503.19786,2510.04950,2508.00614" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <opensearch:totalResults>14</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2402.10949v2</id>
+    <title>The Unreasonable Effectiveness of Eccentric Automatic Prompts</title>
+    <updated>2024-02-20T15:03:00Z</updated>
+    <link href="https://arxiv.org/abs/2402.10949v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.10949v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have demonstrated remarkable problem-solving and basic mathematics abilities. However, their efficacy is highly contingent on the formulation of the prompt. This study endeavors to quantify the influence of incorporating "positive thinking" into the system message of the prompt, then compare that to systematic prompt optimization. We assess the performance of 60 combinations of system message snippets, tested with and without Chain of Thought prompting, across three models with parameters ranging from 7 to 70 billion on the GSM8K dataset. Our findings reveal that results do not universally generalize across models. In most instances, the inclusion of "positive thinking" prompts positively affected model performance. Notably, however, Llama2-70B exhibited an exception when not utilizing Chain of Thought, as the optimal system message was found to be none at all. Given the combinatorial complexity, and thus computation time, of experimenting with hand-tuning prompts for large black-box models, we then compared the performance of the best "positive thinking" prompt against the output of systematic prompt optimization. We show that employing an automated prompt optimizer emerges as the most effective method for enhancing performance, even when working with smaller open-source models. Additionally, our findings reveal that the highest-scoring, automatically-optimized prompt exhibits a degree of peculiarity far beyond expectations.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-09T22:48:45Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Rick Battle</name>
+    </author>
+    <author>
+      <name>Teja Gollapudi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.11903v6</id>
+    <title>Chain-of-Thought Prompting Elicits Reasoning in Large Language Models</title>
+    <updated>2023-01-10T23:07:57Z</updated>
+    <link href="https://arxiv.org/abs/2201.11903v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.11903v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We explore how generating a chain of thought -- a series of intermediate reasoning steps -- significantly improves the ability of large language models to perform complex reasoning. In particular, we show how such reasoning abilities emerge naturally in sufficiently large language models via a simple method called chain of thought prompting, where a few chain of thought demonstrations are provided as exemplars in prompting. Experiments on three large language models show that chain of thought prompting improves performance on a range of arithmetic, commonsense, and symbolic reasoning tasks. The empirical gains can be striking. For instance, prompting a 540B-parameter language model with just eight chain of thought exemplars achieves state of the art accuracy on the GSM8K benchmark of math word problems, surpassing even finetuned GPT-3 with a verifier.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-28T02:33:07Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Jason Wei</name>
+    </author>
+    <author>
+      <name>Xuezhi Wang</name>
+    </author>
+    <author>
+      <name>Dale Schuurmans</name>
+    </author>
+    <author>
+      <name>Maarten Bosma</name>
+    </author>
+    <author>
+      <name>Brian Ichter</name>
+    </author>
+    <author>
+      <name>Fei Xia</name>
+    </author>
+    <author>
+      <name>Ed Chi</name>
+    </author>
+    <author>
+      <name>Quoc Le</name>
+    </author>
+    <author>
+      <name>Denny Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2405.02814v2</id>
+    <title>NegativePrompt: Leveraging Psychology for Large Language Models Enhancement via Negative Emotional Stimuli</title>
+    <updated>2024-05-12T16:11:48Z</updated>
+    <link href="https://arxiv.org/abs/2405.02814v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2405.02814v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have become integral to a wide spectrum of applications, ranging from traditional computing tasks to advanced artificial intelligence (AI) applications. This widespread adoption has spurred extensive research into LLMs across various disciplines, including the social sciences. Notably, studies have revealed that LLMs possess emotional intelligence, which can be further developed through positive emotional stimuli. This discovery raises an intriguing question: can negative emotions similarly influence LLMs, potentially enhancing their performance? In response to this question, we introduce NegativePrompt, a novel approach underpinned by psychological principles, involving ten specifically designed negative emotional stimuli. We embark on rigorous experimental evaluations of five LLMs including Flan-T5-Large, Vicuna, Llama 2, ChatGPT, and GPT-4, across a set of 45 tasks. The results are revealing: NegativePrompt markedly enhances the performance of LLMs, evidenced by relative improvements of 12.89% in Instruction Induction tasks and 46.25% in BIG-Bench tasks. Moreover, we conduct attention visualization experiments to decipher the underlying mechanisms of NegativePrompt's influence. Our research contributes significantly to the understanding of LLMs and emotion interaction, demonstrating the practical efficacy of NegativePrompt as an emotion-driven method and offering novel insights for the enhancement of LLMs in real-world applications. The code is available at https://github.com/wangxu0820/NegativePrompt.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-05-05T05:06:07Z</published>
+    <arxiv:comment>This paper has been accepted by IJCAI 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xu Wang</name>
+    </author>
+    <author>
+      <name>Cheng Li</name>
+    </author>
+    <author>
+      <name>Yi Chang</name>
+    </author>
+    <author>
+      <name>Jindong Wang</name>
+    </author>
+    <author>
+      <name>Yuan Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2310.11324v2</id>
+    <title>Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting</title>
+    <updated>2024-07-01T22:28:01Z</updated>
+    <link href="https://arxiv.org/abs/2310.11324v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2310.11324v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models (LLMs) are adopted as a fundamental component of language technologies, it is crucial to accurately characterize their performance. Because choices in prompt design can strongly influence model behavior, this design process is critical in effectively using any modern pre-trained generative language model. In this work, we focus on LLM sensitivity to a quintessential class of meaning-preserving design choices: prompt formatting. We find that several widely used open-source LLMs are extremely sensitive to subtle changes in prompt formatting in few-shot settings, with performance differences of up to 76 accuracy points when evaluated using LLaMA-2-13B. Sensitivity remains even when increasing model size, the number of few-shot examples, or performing instruction tuning. Our analysis suggests that work evaluating LLMs with prompting-based methods would benefit from reporting a range of performance across plausible prompt formats, instead of the currently-standard practice of reporting performance on a single format. We also show that format performance only weakly correlates between models, which puts into question the methodological validity of comparing models with an arbitrarily chosen, fixed prompt format. To facilitate systematic analysis we propose FormatSpread, an algorithm that rapidly evaluates a sampled set of plausible prompt formats for a given task, and reports the interval of expected performance without accessing model weights. Furthermore, we present a suite of analyses that characterize the nature of this sensitivity, including exploring the influence of particular atomic perturbations and the internal representation of particular formats.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-10-17T15:03:30Z</published>
+    <arxiv:comment>ICLR 2024 Camera Ready version. With respect to the original submission, we added text generation experiments, plots of entire accuracy distributions for each task + stdev computations, and prompt length correlation with spread analysis</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Melanie Sclar</name>
+    </author>
+    <author>
+      <name>Yejin Choi</name>
+    </author>
+    <author>
+      <name>Yulia Tsvetkov</name>
+    </author>
+    <author>
+      <name>Alane Suhr</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2110.14168v2</id>
+    <title>Training Verifiers to Solve Math Word Problems</title>
+    <updated>2021-11-18T00:23:45Z</updated>
+    <link href="https://arxiv.org/abs/2110.14168v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2110.14168v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>State-of-the-art language models can match human performance on many tasks, but they still struggle to robustly perform multi-step mathematical reasoning. To diagnose the failures of current models and support research, we introduce GSM8K, a dataset of 8.5K high quality linguistically diverse grade school math word problems. We find that even the largest transformer models fail to achieve high test performance, despite the conceptual simplicity of this problem distribution. To increase performance, we propose training verifiers to judge the correctness of model completions. At test time, we generate many candidate solutions and select the one ranked highest by the verifier. We demonstrate that verification significantly improves performance on GSM8K, and we provide strong empirical evidence that verification scales more effectively with increased data than a finetuning baseline.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-10-27T04:49:45Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Karl Cobbe</name>
+    </author>
+    <author>
+      <name>Vineet Kosaraju</name>
+    </author>
+    <author>
+      <name>Mohammad Bavarian</name>
+    </author>
+    <author>
+      <name>Mark Chen</name>
+    </author>
+    <author>
+      <name>Heewoo Jun</name>
+    </author>
+    <author>
+      <name>Lukasz Kaiser</name>
+    </author>
+    <author>
+      <name>Matthias Plappert</name>
+    </author>
+    <author>
+      <name>Jerry Tworek</name>
+    </author>
+    <author>
+      <name>Jacob Hilton</name>
+    </author>
+    <author>
+      <name>Reiichiro Nakano</name>
+    </author>
+    <author>
+      <name>Christopher Hesse</name>
+    </author>
+    <author>
+      <name>John Schulman</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2307.11760v7</id>
+    <title>Large Language Models Understand and Can be Enhanced by Emotional Stimuli</title>
+    <updated>2023-11-12T12:35:41Z</updated>
+    <link href="https://arxiv.org/abs/2307.11760v7" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2307.11760v7" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Emotional intelligence significantly impacts our daily behaviors and interactions. Although Large Language Models (LLMs) are increasingly viewed as a stride toward artificial general intelligence, exhibiting impressive performance in numerous tasks, it is still uncertain if LLMs can genuinely grasp psychological emotional stimuli. Understanding and responding to emotional cues gives humans a distinct advantage in problem-solving. In this paper, we take the first step towards exploring the ability of LLMs to understand emotional stimuli. To this end, we first conduct automatic experiments on 45 tasks using various LLMs, including Flan-T5-Large, Vicuna, Llama 2, BLOOM, ChatGPT, and GPT-4. Our tasks span deterministic and generative applications that represent comprehensive evaluation scenarios. Our automatic experiments show that LLMs have a grasp of emotional intelligence, and their performance can be improved with emotional prompts (which we call "EmotionPrompt" that combines the original prompt with emotional stimuli), e.g., 8.00% relative performance improvement in Instruction Induction and 115% in BIG-Bench. In addition to those deterministic tasks that can be automatically evaluated using existing metrics, we conducted a human study with 106 participants to assess the quality of generative tasks using both vanilla and emotional prompts. Our human study results demonstrate that EmotionPrompt significantly boosts the performance of generative tasks (10.9% average improvement in terms of performance, truthfulness, and responsibility metrics). We provide an in-depth discussion regarding why EmotionPrompt works for LLMs and the factors that may influence its performance. We posit that EmotionPrompt heralds a novel avenue for exploring interdisciplinary knowledge for human-LLMs interaction.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-07-14T00:57:12Z</published>
+    <arxiv:comment>Technical report; updated the std error for human study; short version (v1) was accepted by LLM@IJCAI'23; 32 pages; more work: https://llm-enhance.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Cheng Li</name>
+    </author>
+    <author>
+      <name>Jindong Wang</name>
+    </author>
+    <author>
+      <name>Yixuan Zhang</name>
+    </author>
+    <author>
+      <name>Kaijie Zhu</name>
+    </author>
+    <author>
+      <name>Wenxin Hou</name>
+    </author>
+    <author>
+      <name>Jianxun Lian</name>
+    </author>
+    <author>
+      <name>Fang Luo</name>
+    </author>
+    <author>
+      <name>Qiang Yang</name>
+    </author>
+    <author>
+      <name>Xing Xie</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2312.16171v2</id>
+    <title>Principled Instructions Are All You Need for Questioning LLaMA-1/2, GPT-3.5/4</title>
+    <updated>2024-01-18T18:41:09Z</updated>
+    <link href="https://arxiv.org/abs/2312.16171v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2312.16171v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces 26 guiding principles designed to streamline the process of querying and prompting large language models. Our goal is to simplify the underlying concepts of formulating questions for various scales of large language models, examining their abilities, and enhancing user comprehension on the behaviors of different scales of large language models when feeding into different prompts. Extensive experiments are conducted on LLaMA-1/2 (7B, 13B and 70B), GPT-3.5/4 to verify the effectiveness of the proposed principles on instructions and prompts design. We hope that this work can provide a better guide for researchers working on the prompting of large language models. Project page is available at https://github.com/VILA-Lab/ATLAS.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-12-26T18:59:33Z</published>
+    <arxiv:comment>Github at: https://github.com/VILA-Lab/ATLAS</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Sondos Mahmoud Bsharat</name>
+    </author>
+    <author>
+      <name>Aidar Myrzakhan</name>
+    </author>
+    <author>
+      <name>Zhiqiang Shen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.04950v1</id>
+    <title>Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy (short paper)</title>
+    <updated>2025-10-06T15:50:39Z</updated>
+    <link href="https://arxiv.org/abs/2510.04950v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.04950v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The wording of natural language prompts has been shown to influence the performance of large language models (LLMs), yet the role of politeness and tone remains underexplored. In this study, we investigate how varying levels of prompt politeness affect model accuracy on multiple-choice questions. We created a dataset of 50 base questions spanning mathematics, science, and history, each rewritten into five tone variants: Very Polite, Polite, Neutral, Rude, and Very Rude, yielding 250 unique prompts. Using ChatGPT 4o, we evaluated responses across these conditions and applied paired sample t-tests to assess statistical significance. Contrary to expectations, impolite prompts consistently outperformed polite ones, with accuracy ranging from 80.8% for Very Polite prompts to 84.8% for Very Rude prompts. These findings differ from earlier studies that associated rudeness with poorer outcomes, suggesting that newer LLMs may respond differently to tonal variation. Our results highlight the importance of studying pragmatic aspects of prompting and raise broader questions about the social dimensions of human-AI interaction.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.NE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-06T15:50:39Z</published>
+    <arxiv:comment>5 pages, 3 tables; includes Limitations and Ethical Considerations sections; short paper under submission to Findings of ACL 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Om Dobariya</name>
+    </author>
+    <author>
+      <name>Akhil Kumar</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2503.19786v1</id>
+    <title>Gemma 3 Technical Report</title>
+    <updated>2025-03-25T15:52:34Z</updated>
+    <link href="https://arxiv.org/abs/2503.19786v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2503.19786v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Gemma 3, a multimodal addition to the Gemma family of lightweight open models, ranging in scale from 1 to 27 billion parameters. This version introduces vision understanding abilities, a wider coverage of languages and longer context - at least 128K tokens. We also change the architecture of the model to reduce the KV-cache memory that tends to explode with long context. This is achieved by increasing the ratio of local to global attention layers, and keeping the span on local attention short. The Gemma 3 models are trained with distillation and achieve superior performance to Gemma 2 for both pre-trained and instruction finetuned versions. In particular, our novel post-training recipe significantly improves the math, chat, instruction-following and multilingual abilities, making Gemma3-4B-IT competitive with Gemma2-27B-IT and Gemma3-27B-IT comparable to Gemini-1.5-Pro across benchmarks. We release all our models to the community.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-25T15:52:34Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name> Gemma Team</name>
+    </author>
+    <author>
+      <name>Aishwarya Kamath</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Johan Ferret</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shreya Pathak</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nino Vieillard</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ramona Merhej</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sarah Perrin</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tatiana Matejovicova</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexandre Ramé</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Morgane Rivière</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Louis Rouillard</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Thomas Mesnard</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Geoffrey Cideron</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jean-bastien Grill</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sabela Ramos</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Edouard Yvinec</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Michelle Casbon</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Etienne Pot</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ivo Penchev</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Gaël Liu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Francesco Visin</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kathleen Kenealy</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lucas Beyer</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xiaohai Zhai</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anton Tsitsulin</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Robert Busa-Fekete</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alex Feng</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Noveen Sachdeva</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Benjamin Coleman</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yi Gao</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Basil Mustafa</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Iain Barr</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Emilio Parisotto</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>David Tian</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matan Eyal</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Colin Cherry</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jan-Thorsten Peter</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Danila Sinopalnikov</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Surya Bhupatiraju</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rishabh Agarwal</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mehran Kazemi</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dan Malkin</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ravin Kumar</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>David Vilar</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Idan Brusilovsky</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jiaming Luo</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Andreas Steiner</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Abe Friesen</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Abhanshu Sharma</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Abheesht Sharma</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Adi Mayrav Gilady</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Adrian Goedeckemeyer</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alaa Saade</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alex Feng</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexander Kolesnikov</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alexei Bendebury</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Alvin Abdagic</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Amit Vadi</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>András György</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>André Susano Pinto</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anil Das</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ankur Bapna</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Antoine Miech</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Antoine Yang</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Antonia Paterson</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ashish Shenoy</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ayan Chakrabarti</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bilal Piot</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bo Wu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bobak Shahriari</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Bryce Petrini</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Charlie Chen</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Charline Le Lan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Christopher A. Choquette-Choo</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>CJ Carey</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Cormac Brick</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Daniel Deutsch</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Danielle Eisenbud</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dee Cattle</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Derek Cheng</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dimitris Paparas</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Divyashree Shivakumar Sreepathihalli</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Doug Reid</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dustin Tran</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Dustin Zelle</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Eric Noland</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Erwin Huizenga</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Eugene Kharitonov</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Frederick Liu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Gagik Amirkhanyan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Glenn Cameron</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Hadi Hashemi</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Hanna Klimczak-Plucińska</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Harman Singh</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Harsh Mehta</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Harshal Tushar Lehri</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Hussein Hazimeh</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ian Ballantyne</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Idan Szpektor</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ivan Nardini</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jean Pouget-Abadie</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jetha Chan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Joe Stanton</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>John Wieting</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jonathan Lai</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jordi Orbay</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Joseph Fernandez</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Josh Newlan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ju-yeong Ji</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jyotinder Singh</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kat Black</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kathy Yu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kevin Hui</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kiran Vodrahalli</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Klaus Greff</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Linhai Qiu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marcella Valentine</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marina Coelho</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Marvin Ritter</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matt Hoffman</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Matthew Watson</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Mayank Chaturvedi</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Michael Moynihan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Min Ma</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nabila Babar</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Natasha Noy</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nathan Byrd</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nick Roy</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nikola Momchev</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nilay Chauhan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Noveen Sachdeva</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Oskar Bunyan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pankil Botarda</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Paul Caron</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Paul Kishan Rubenstein</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Phil Culliton</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Philipp Schmid</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pier Giuseppe Sessa</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pingmei Xu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Piotr Stanczyk</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Pouya Tafti</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rakesh Shivanna</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Renjie Wu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Renke Pan</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Reza Rokni</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rob Willoughby</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rohith Vallu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Ryan Mullins</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sammy Jerome</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sara Smoot</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sertan Girgin</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shariq Iqbal</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shashir Reddy</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Shruti Sheth</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Siim Põder</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sijal Bhatnagar</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sindhu Raghuram Panyam</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Sivan Eiger</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Susan Zhang</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tianqi Liu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Trevor Yacovone</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tyler Liechty</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Uday Kalra</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Utku Evci</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vedant Misra</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vincent Roseberry</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vlad Feinberg</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vlad Kolesnikov</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Woohyun Han</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Woosuk Kwon</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Xi Chen</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yinlam Chow</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yuvein Zhu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zichuan Wei</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zoltan Egyed</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Victor Cotruta</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Minh Giang</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Phoebe Kirk</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Anand Rao</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Kat Black</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Nabila Babar</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jessica Lo</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Erica Moreira</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Luiz Gustavo Martins</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Omar Sanseviero</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Lucas Gonzalez</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zach Gleicher</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Tris Warkentin</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Vahab Mirrokni</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Evan Senter</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Eli Collins</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Joelle Barral</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Zoubin Ghahramani</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Raia Hadsell</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Yossi Matias</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>D. Sculley</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Slav Petrov</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Noah Fiedel</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Noam Shazeer</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Oriol Vinyals</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jeff Dean</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Demis Hassabis</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Koray Kavukcuoglu</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Clement Farabet</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Elena Buchatskaya</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Jean-Baptiste Alayrac</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Rohan Anil</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name> Dmitry</name>
+      <arxiv:affiliation>Dima</arxiv:affiliation>
+    </author>
+    <author>
+      <name> Lepikhin</name>
+    </author>
+    <author>
+      <name>Sebastian Borgeaud</name>
+    </author>
+    <author>
+      <name>Olivier Bachem</name>
+    </author>
+    <author>
+      <name>Armand Joulin</name>
+    </author>
+    <author>
+      <name>Alek Andreev</name>
+    </author>
+    <author>
+      <name>Cassidy Hardin</name>
+    </author>
+    <author>
+      <name>Robert Dadashi</name>
+    </author>
+    <author>
+      <name>Léonard Hussenot</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2401.03729v3</id>
+    <title>The Butterfly Effect of Altering Prompts: How Small Changes and Jailbreaks Affect Large Language Model Performance</title>
+    <updated>2024-04-01T20:56:11Z</updated>
+    <link href="https://arxiv.org/abs/2401.03729v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2401.03729v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) are regularly being used to label data across many domains and for myriad tasks. By simply asking the LLM for an answer, or ``prompting,'' practitioners are able to use LLMs to quickly get a response for an arbitrary task. This prompting is done through a series of decisions by the practitioner, from simple wording of the prompt, to requesting the output in a certain data format, to jailbreaking in the case of prompts that address more sensitive topics. In this work, we ask: do variations in the way a prompt is constructed change the ultimate decision of the LLM? We answer this using a series of prompt variations across a variety of text classification tasks. We find that even the smallest of perturbations, such as adding a space at the end of a prompt, can cause the LLM to change its answer. Further, we find that requesting responses in XML and commonly used jailbreaks can have cataclysmic effects on the data labeled by LLMs.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-01-08T08:28:08Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Abel Salinas</name>
+    </author>
+    <author>
+      <name>Fred Morstatter</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.11916v4</id>
+    <title>Large Language Models are Zero-Shot Reasoners</title>
+    <updated>2023-01-29T05:14:17Z</updated>
+    <link href="https://arxiv.org/abs/2205.11916v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.11916v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Pretrained large language models (LLMs) are widely used in many sub-fields of natural language processing (NLP) and generally known as excellent few-shot learners with task-specific exemplars. Notably, chain of thought (CoT) prompting, a recent technique for eliciting complex multi-step reasoning through step-by-step answer examples, achieved the state-of-the-art performances in arithmetics and symbolic reasoning, difficult system-2 tasks that do not follow the standard scaling laws for LLMs. While these successes are often attributed to LLMs' ability for few-shot learning, we show that LLMs are decent zero-shot reasoners by simply adding "Let's think step by step" before each answer. Experimental results demonstrate that our Zero-shot-CoT, using the same single prompt template, significantly outperforms zero-shot LLM performances on diverse benchmark reasoning tasks including arithmetics (MultiArith, GSM8K, AQUA-RAT, SVAMP), symbolic reasoning (Last Letter, Coin Flip), and other logical reasoning tasks (Date Understanding, Tracking Shuffled Objects), without any hand-crafted few-shot examples, e.g. increasing the accuracy on MultiArith from 17.7% to 78.7% and GSM8K from 10.4% to 40.7% with large InstructGPT model (text-davinci-002), as well as similar magnitudes of improvements with another off-the-shelf large model, 540B parameter PaLM. The versatility of this single prompt across very diverse reasoning tasks hints at untapped and understudied fundamental zero-shot capabilities of LLMs, suggesting high-level, multi-task broad cognitive capabilities may be extracted by simple prompting. We hope our work not only serves as the minimal strongest zero-shot baseline for the challenging reasoning benchmarks, but also highlights the importance of carefully exploring and analyzing the enormous zero-shot knowledge hidden inside LLMs before crafting finetuning datasets or few-shot exemplars.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-24T09:22:26Z</published>
+    <arxiv:comment>Accepted to NeurIPS2022. Our code is available at https://github.com/kojima-takeshi188/zero_shot_cot</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Takeshi Kojima</name>
+    </author>
+    <author>
+      <name>Shixiang Shane Gu</name>
+    </author>
+    <author>
+      <name>Machel Reid</name>
+    </author>
+    <author>
+      <name>Yutaka Matsuo</name>
+    </author>
+    <author>
+      <name>Yusuke Iwasawa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2009.03300v3</id>
+    <title>Measuring Massive Multitask Language Understanding</title>
+    <updated>2021-01-12T18:57:11Z</updated>
+    <link href="https://arxiv.org/abs/2009.03300v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2009.03300v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a new test to measure a text model's multitask accuracy. The test covers 57 tasks including elementary mathematics, US history, computer science, law, and more. To attain high accuracy on this test, models must possess extensive world knowledge and problem solving ability. We find that while most recent models have near random-chance accuracy, the very largest GPT-3 model improves over random chance by almost 20 percentage points on average. However, on every one of the 57 tasks, the best models still need substantial improvements before they can reach expert-level accuracy. Models also have lopsided performance and frequently do not know when they are wrong. Worse, they still have near-random accuracy on some socially important subjects such as morality and law. By comprehensively evaluating the breadth and depth of a model's academic and professional understanding, our test can be used to analyze models across many tasks and to identify important shortcomings.</summary>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-09-07T17:59:25Z</published>
+    <arxiv:comment>ICLR 2021; the test and code is available at https://github.com/hendrycks/test</arxiv:comment>
+    <arxiv:primary_category term="cs.CY"/>
+    <author>
+      <name>Dan Hendrycks</name>
+    </author>
+    <author>
+      <name>Collin Burns</name>
+    </author>
+    <author>
+      <name>Steven Basart</name>
+    </author>
+    <author>
+      <name>Andy Zou</name>
+    </author>
+    <author>
+      <name>Mantas Mazeika</name>
+    </author>
+    <author>
+      <name>Dawn Song</name>
+    </author>
+    <author>
+      <name>Jacob Steinhardt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.00614v1</id>
+    <title>Prompting Science Report 3: I'll pay you or I'll kill you -- but will you care?</title>
+    <updated>2025-08-01T13:23:21Z</updated>
+    <link href="https://arxiv.org/abs/2508.00614v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.00614v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This is the third in a series of short reports that seek to help business, education, and policy leaders understand the technical details of working with AI through rigorous testing. In this report, we investigate two commonly held prompting beliefs: a) offering to tip the AI model and b) threatening the AI model. Tipping was a commonly shared tactic for improving AI performance and threats have been endorsed by Google Founder Sergey Brin (All-In, May 2025, 8:20) who observed that 'models tend to do better if you threaten them,' a claim we subject to empirical testing here. We evaluate model performance on GPQA (Rein et al. 2024) and MMLU-Pro (Wang et al. 2024).
+  We demonstrate two things:
+  - Threatening or tipping a model generally has no significant effect on benchmark performance.
+  - Prompt variations can significantly affect performance on a per-question level. However, it is hard to know in advance whether a particular prompting approach will help or harm the LLM's ability to answer any particular question.
+  Taken together, this suggests that simple prompting variations might not be as effective as previously assumed, especially for difficult problems. However, as reported previously (Meincke et al. 2025a), prompting approaches can yield significantly different results for individual questions.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-01T13:23:21Z</published>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Lennart Meincke</name>
+    </author>
+    <author>
+      <name>Ethan Mollick</name>
+    </author>
+    <author>
+      <name>Lilach Mollick</name>
+    </author>
+    <author>
+      <name>Dan Shapiro</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2402.14531v2</id>
+    <title>Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance</title>
+    <updated>2024-10-14T12:34:55Z</updated>
+    <link href="https://arxiv.org/abs/2402.14531v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2402.14531v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate the impact of politeness levels in prompts on the performance of large language models (LLMs). Polite language in human communications often garners more compliance and effectiveness, while rudeness can cause aversion, impacting response quality. We consider that LLMs mirror human communication traits, suggesting they align with human cultural norms. We assess the impact of politeness in prompts on LLMs across English, Chinese, and Japanese tasks. We observed that impolite prompts often result in poor performance, but overly polite language does not guarantee better outcomes. The best politeness level is different according to the language. This phenomenon suggests that LLMs not only reflect human behavior but are also influenced by language, particularly in different cultural contexts. Our findings highlight the need to factor in politeness for cross-cultural natural language processing and LLM usage.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-02-22T13:24:10Z</published>
+    <arxiv:comment>SICon 2024</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Ziqi Yin</name>
+    </author>
+    <author>
+      <name>Hao Wang</name>
+    </author>
+    <author>
+      <name>Kaito Horio</name>
+    </author>
+    <author>
+      <name>Daisuke Kawahara</name>
+    </author>
+    <author>
+      <name>Satoshi Sekine</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,13 @@
+li2023emotionprompt 2307.11760
+yin2024respect 2402.14531
+bsharat2023principled 2312.16171
+wang2024negativeprompt 2405.02814
+battle2024eccentric 2402.10949
+salinas2024butterfly 2401.03729
+sclar2023quantifying 2310.11324
+kojima2022zeroshot 2205.11916
+cobbe2021gsm8k 2110.14168
+hendrycks2020mmlu 2009.03300
+wei2022cot 2201.11903
+dobariya2025mindyourtone 2510.04950
+meincke2025prompting3 2508.00614

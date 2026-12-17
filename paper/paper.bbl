@@ -1,0 +1,124 @@
+\begin{thebibliography}{17}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Battle and Gollapudi(2024)]{battle2024eccentric}
+Rick Battle and Teja Gollapudi.
+\newblock {The Unreasonable Effectiveness of Eccentric Automatic Prompts},
+  2024.
+\newblock URL \url{https://arxiv.org/abs/2402.10949}.
+
+\bibitem[Bsharat et~al.(2023)Bsharat, Myrzakhan, and
+  Shen]{bsharat2023principled}
+Sondos~Mahmoud Bsharat, Aidar Myrzakhan, and Zhiqiang Shen.
+\newblock {Principled Instructions Are All You Need for Questioning LLaMA-1/2,
+  GPT-3.5/4}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2312.16171}.
+
+\bibitem[Cobbe et~al.(2021)Cobbe, Kosaraju, Bavarian, Chen, Jun, Kaiser,
+  Plappert, Tworek, Hilton, Nakano, Hesse, and Schulman]{cobbe2021gsm8k}
+Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz
+  Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano,
+  Christopher Hesse, and John Schulman.
+\newblock {Training Verifiers to Solve Math Word Problems}, 2021.
+\newblock URL \url{https://arxiv.org/abs/2110.14168}.
+
+\bibitem[Dobariya and Kumar(2025)]{dobariya2025mindyourtone}
+Om~Dobariya and Akhil Kumar.
+\newblock {Mind Your Tone: Investigating How Prompt Politeness Affects LLM
+  Accuracy (short paper)}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2510.04950}.
+
+\bibitem[Hendrycks et~al.(2020)Hendrycks, Burns, Basart, Zou, Mazeika, Song,
+  and Steinhardt]{hendrycks2020mmlu}
+Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn
+  Song, and Jacob Steinhardt.
+\newblock {Measuring Massive Multitask Language Understanding}, 2020.
+\newblock URL \url{https://arxiv.org/abs/2009.03300}.
+
+\bibitem[Holm(1979)]{holm1979simple}
+Sture Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+
+\bibitem[Kojima et~al.(2022)Kojima, Gu, Reid, Matsuo, and
+  Iwasawa]{kojima2022zeroshot}
+Takeshi Kojima, Shixiang~Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke
+  Iwasawa.
+\newblock {Large Language Models are Zero-Shot Reasoners}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2205.11916}.
+
+\bibitem[Li et~al.(2023)Li, Wang, Zhang, Zhu, Hou, Lian, Luo, Yang, and
+  Xie]{li2023emotionprompt}
+Cheng Li, Jindong Wang, Yixuan Zhang, Kaijie Zhu, Wenxin Hou, Jianxun Lian,
+  Fang Luo, Qiang Yang, and Xing Xie.
+\newblock {Large Language Models Understand and Can be Enhanced by Emotional
+  Stimuli}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2307.11760}.
+
+\bibitem[McNemar(1947)]{mcnemar1947note}
+Quinn McNemar.
+\newblock Note on the sampling error of the difference between correlated
+  proportions or percentages.
+\newblock \emph{Psychometrika}, 12\penalty0 (2):\penalty0 153--157, 1947.
+
+\bibitem[Meincke et~al.(2025)Meincke, Mollick, Mollick, and
+  Shapiro]{meincke2025prompting3}
+Lennart Meincke, Ethan Mollick, Lilach Mollick, and Dan Shapiro.
+\newblock {Prompting Science Report 3: I'll pay you or I'll kill you -- but
+  will you care?}, 2025.
+\newblock URL \url{https://arxiv.org/abs/2508.00614}.
+
+\bibitem[Okabe and Ito(2008)]{okabe2008color}
+Masataka Okabe and Kei Ito.
+\newblock Color universal design ({CUD}): How to make figures and presentations
+  that are friendly to colorblind people.
+\newblock \url{https://jfly.uni-koeln.de/color/}, 2008.
+
+\bibitem[Salinas and Morstatter(2024)]{salinas2024butterfly}
+Abel Salinas and Fred Morstatter.
+\newblock {The Butterfly Effect of Altering Prompts: How Small Changes and
+  Jailbreaks Affect Large Language Model Performance}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2401.03729}.
+
+\bibitem[Sclar et~al.(2023)Sclar, Choi, Tsvetkov, and
+  Suhr]{sclar2023quantifying}
+Melanie Sclar, Yejin Choi, Yulia Tsvetkov, and Alane Suhr.
+\newblock {Quantifying Language Models' Sensitivity to Spurious Features in
+  Prompt Design or: How I learned to start worrying about prompt formatting},
+  2023.
+\newblock URL \url{https://arxiv.org/abs/2310.11324}.
+
+\bibitem[Wang et~al.(2024)Wang, Li, Chang, Wang, and
+  Wu]{wang2024negativeprompt}
+Xu~Wang, Cheng Li, Yi~Chang, Jindong Wang, and Yuan Wu.
+\newblock {NegativePrompt: Leveraging Psychology for Large Language Models
+  Enhancement via Negative Emotional Stimuli}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2405.02814}.
+
+\bibitem[Wei et~al.(2022)Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le,
+  and Zhou]{wei2022cot}
+Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia,
+  Ed~Chi, Quoc Le, and Denny Zhou.
+\newblock {Chain-of-Thought Prompting Elicits Reasoning in Large Language
+  Models}, 2022.
+\newblock URL \url{https://arxiv.org/abs/2201.11903}.
+
+\bibitem[Wilson(1927)]{wilson1927probable}
+Edwin~B. Wilson.
+\newblock Probable inference, the law of succession, and statistical inference.
+\newblock \emph{Journal of the American Statistical Association}, 22\penalty0
+  (158):\penalty0 209--212, 1927.
+
+\bibitem[Yin et~al.(2024)Yin, Wang, Horio, Kawahara, and
+  Sekine]{yin2024respect}
+Ziqi Yin, Hao Wang, Kaito Horio, Daisuke Kawahara, and Satoshi Sekine.
+\newblock {Should We Respect LLMs? A Cross-Lingual Study on the Influence of
+  Prompt Politeness on LLM Performance}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.14531}.
+
+\end{thebibliography}

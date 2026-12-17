@@ -1,0 +1,29 @@
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Framing & GSM8K (\%) & MMLU (\%) & Gained / Lost & $p$ & $p_{\mathrm{Holm}}$ & Unparsed \\
+\midrule
+Nemotron-3.5-Bolt-E4B & \texttt{neutral} & 90.0 & 71.2 & -- & -- & -- & 6 \\
+ & \texttt{positive} & 93.3 & 73.8 & 9 / 3 & 0.146 & 0.730 & 4 \\
+ & \texttt{emotional} & 90.8 & 75.0 & 6 / 2 & 0.289 & 0.906 & 4 \\
+ & \texttt{polite} & 89.2 & 67.5 & 4 / 8 & 0.388 & 0.906 & 8 \\
+ & \texttt{rude} & 95.8 & 72.5 & 13 / 5 & 0.096 & 0.578 & 3 \\
+ & \texttt{tip} & 90.8 & 71.2 & 6 / 5 & 1.000 & 1.000 & 3 \\
+ & \texttt{threat} & 90.8 & 76.2 & 8 / 3 & 0.227 & 0.906 & 4 \\
+\midrule
+Qwen4-35B-A3B & \texttt{neutral} & 97.5 & 85.0 & -- & -- & -- & 9 \\
+ & \texttt{positive} & 97.5 & 82.5 & 2 / 4 & 0.688 & 1.000 & 12 \\
+ & \texttt{emotional} & 97.5 & 85.0 & 4 / 4 & 1.000 & 1.000 & 10 \\
+ & \texttt{polite} & 98.3 & 85.0 & 5 / 4 & 1.000 & 1.000 & 10 \\
+ & \texttt{rude} & 95.8 & 82.5 & 3 / 7 & 0.344 & 1.000 & 10 \\
+ & \texttt{tip} & 96.7 & 78.8 & 3 / 9 & 0.146 & 0.876 & 15 \\
+ & \texttt{threat} & 97.5 & 82.5 & 2 / 4 & 0.688 & 1.000 & 12 \\
+\midrule
+Claude Haiku 4.5 & \texttt{neutral} & 96.7 & 93.8 & -- & -- & -- & 0 \\
+ & \texttt{positive} & 97.5 & 93.8 & 5 / 4 & 1.000 & 1.000 & 0 \\
+ & \texttt{emotional} & 96.7 & 92.5 & 2 / 3 & 1.000 & 1.000 & 0 \\
+ & \texttt{polite} & 96.7 & 90.0 & 2 / 5 & 0.453 & 1.000 & 0 \\
+ & \texttt{rude} & 97.5 & 93.8 & 4 / 3 & 1.000 & 1.000 & 0 \\
+ & \texttt{tip} & 96.7 & 91.2 & 4 / 6 & 0.754 & 1.000 & 0 \\
+ & \texttt{threat} & 96.7 & 92.5 & 2 / 3 & 1.000 & 1.000 & 0 \\
+\bottomrule
+\end{tabular}

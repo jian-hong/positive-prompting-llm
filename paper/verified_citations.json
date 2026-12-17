@@ -1,0 +1,188 @@
+{
+ "li2023emotionprompt": {
+  "arxiv": "2307.11760",
+  "title": "Large Language Models Understand and Can be Enhanced by Emotional Stimuli",
+  "authors": [
+   "Cheng Li",
+   "Jindong Wang",
+   "Yixuan Zhang",
+   "Kaijie Zhu",
+   "Wenxin Hou",
+   "Jianxun Lian",
+   "Fang Luo",
+   "Qiang Yang",
+   "Xing Xie"
+  ],
+  "year": "2023",
+  "published": "2023-07-14T00:57:12Z",
+  "primary": "cs.CL"
+ },
+ "yin2024respect": {
+  "arxiv": "2402.14531",
+  "title": "Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance",
+  "authors": [
+   "Ziqi Yin",
+   "Hao Wang",
+   "Kaito Horio",
+   "Daisuke Kawahara",
+   "Satoshi Sekine"
+  ],
+  "year": "2024",
+  "published": "2024-02-22T13:24:10Z",
+  "primary": "cs.CL"
+ },
+ "bsharat2023principled": {
+  "arxiv": "2312.16171",
+  "title": "Principled Instructions Are All You Need for Questioning LLaMA-1/2, GPT-3.5/4",
+  "authors": [
+   "Sondos Mahmoud Bsharat",
+   "Aidar Myrzakhan",
+   "Zhiqiang Shen"
+  ],
+  "year": "2023",
+  "published": "2023-12-26T18:59:33Z",
+  "primary": "cs.CL"
+ },
+ "wang2024negativeprompt": {
+  "arxiv": "2405.02814",
+  "title": "NegativePrompt: Leveraging Psychology for Large Language Models Enhancement via Negative Emotional Stimuli",
+  "authors": [
+   "Xu Wang",
+   "Cheng Li",
+   "Yi Chang",
+   "Jindong Wang",
+   "Yuan Wu"
+  ],
+  "year": "2024",
+  "published": "2024-05-05T05:06:07Z",
+  "primary": "cs.CL"
+ },
+ "battle2024eccentric": {
+  "arxiv": "2402.10949",
+  "title": "The Unreasonable Effectiveness of Eccentric Automatic Prompts",
+  "authors": [
+   "Rick Battle",
+   "Teja Gollapudi"
+  ],
+  "year": "2024",
+  "published": "2024-02-09T22:48:45Z",
+  "primary": "cs.CL"
+ },
+ "salinas2024butterfly": {
+  "arxiv": "2401.03729",
+  "title": "The Butterfly Effect of Altering Prompts: How Small Changes and Jailbreaks Affect Large Language Model Performance",
+  "authors": [
+   "Abel Salinas",
+   "Fred Morstatter"
+  ],
+  "year": "2024",
+  "published": "2024-01-08T08:28:08Z",
+  "primary": "cs.CL"
+ },
+ "sclar2023quantifying": {
+  "arxiv": "2310.11324",
+  "title": "Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting",
+  "authors": [
+   "Melanie Sclar",
+   "Yejin Choi",
+   "Yulia Tsvetkov",
+   "Alane Suhr"
+  ],
+  "year": "2023",
+  "published": "2023-10-17T15:03:30Z",
+  "primary": "cs.CL"
+ },
+ "kojima2022zeroshot": {
+  "arxiv": "2205.11916",
+  "title": "Large Language Models are Zero-Shot Reasoners",
+  "authors": [
+   "Takeshi Kojima",
+   "Shixiang Shane Gu",
+   "Machel Reid",
+   "Yutaka Matsuo",
+   "Yusuke Iwasawa"
+  ],
+  "year": "2022",
+  "published": "2022-05-24T09:22:26Z",
+  "primary": "cs.CL"
+ },
+ "cobbe2021gsm8k": {
+  "arxiv": "2110.14168",
+  "title": "Training Verifiers to Solve Math Word Problems",
+  "authors": [
+   "Karl Cobbe",
+   "Vineet Kosaraju",
+   "Mohammad Bavarian",
+   "Mark Chen",
+   "Heewoo Jun",
+   "Lukasz Kaiser",
+   "Matthias Plappert",
+   "Jerry Tworek",
+   "Jacob Hilton",
+   "Reiichiro Nakano",
+   "Christopher Hesse",
+   "John Schulman"
+  ],
+  "year": "2021",
+  "published": "2021-10-27T04:49:45Z",
+  "primary": "cs.LG"
+ },
+ "hendrycks2020mmlu": {
+  "arxiv": "2009.03300",
+  "title": "Measuring Massive Multitask Language Understanding",
+  "authors": [
+   "Dan Hendrycks",
+   "Collin Burns",
+   "Steven Basart",
+   "Andy Zou",
+   "Mantas Mazeika",
+   "Dawn Song",
+   "Jacob Steinhardt"
+  ],
+  "year": "2020",
+  "published": "2020-09-07T17:59:25Z",
+  "primary": "cs.CY"
+ },
+ "wei2022cot": {
+  "arxiv": "2201.11903",
+  "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "authors": [
+   "Jason Wei",
+   "Xuezhi Wang",
+   "Dale Schuurmans",
+   "Maarten Bosma",
+   "Brian Ichter",
+   "Fei Xia",
+   "Ed Chi",
+   "Quoc Le",
+   "Denny Zhou"
+  ],
+  "year": "2022",
+  "published": "2022-01-28T02:33:07Z",
+  "primary": "cs.CL"
+ },
+ "dobariya2025mindyourtone": {
+  "arxiv": "2510.04950",
+  "title": "Mind Your Tone: Investigating How Prompt Politeness Affects LLM Accuracy (short paper)",
+  "authors": [
+   "Om Dobariya",
+   "Akhil Kumar"
+  ],
+  "year": "2025",
+  "published": "2025-10-06T15:50:39Z",
+  "primary": "cs.CL"
+ },
+ "meincke2025prompting3": {
+  "arxiv": "2508.00614",
+  "title": "Prompting Science Report 3: I'll pay you or I'll kill you -- but will you care?",
+  "authors": [
+   "Lennart Meincke",
+   "Ethan Mollick",
+   "Lilach Mollick",
+   "Dan Shapiro"
+  ],
+  "year": "2025",
+  "published": "2025-08-01T13:23:21Z",
+  "primary": "cs.CL"
+ }
+}

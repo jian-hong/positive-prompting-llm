@@ -1,0 +1,184 @@
+% Built with the research production line in /workspace/research/_pipeline (official NeurIPS 2026 style, preprint mode).
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2026}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts,amsmath,amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+\graphicspath{{../figures/}}
+\newcommand{\fr}[1]{\texttt{#1}}
+
+\title{Be Nice, Be Rude, or Just Ask?\\Prompt Framing Changes How Much LLMs Write,\\Not How Often They Are Right}
+
+\author{%
+  Jian Hong (Gerald) Oo\\
+  AI Engineer, Ascend AI FAE, Huawei International\\
+  \texttt{oojianhongg@gmail.com}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Practitioner folklore holds that large language models (LLMs) answer better when users encourage them, stress that the task matters to their career, are polite, offer a tip, or threaten them. Early studies reported sizeable gains from such ``emotional stimuli''. We test six psychological framings---\fr{positive} encouragement, \fr{emotional} stakes, \fr{polite}, \fr{rude}, a \fr{tip}, and a \fr{threat}---against a \fr{neutral} prompt on 200 fixed items (120 GSM8K math word problems and 80 MMLU multiple-choice questions) with three current models from three providers (Claude Haiku 4.5, Qwen4-35B-A3B and Nemotron-3.5-Bolt-E4B), using greedy decoding and a paired design: 4{,}200 scored responses, all logged. No framing changed accuracy detectably. Pooled over models (600 paired item--model observations per framing), every accuracy difference from neutral lay between $-1.2$ and $+0.8$ percentage points (pp), every 95\% confidence interval lay inside $[-3.0, +2.7]$\,pp, and no exact McNemar test survived Holm correction. The largest single-model difference, $+4.0$\,pp for rude prompts on the smallest model, was not significant ($p_{\mathrm{Holm}}=0.58$). Framing did reliably change \emph{response length}: encouragement lengthened answers for all three models (by 5--12\%), and rudeness shortened them for two (by 7\% and 13\%). For current instruction-tuned models asked to reason step by step, psychological framing is a style control rather than an accuracy lever. Code, prompts and raw responses are released.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+How a request is worded can change what an LLM returns. Formatting choices that preserve meaning can move few-shot accuracy by tens of points~\citep{sclar2023quantifying}, and even a trailing space can flip a classification~\citep{salinas2024butterfly}. A more psychological strand of work asks whether models respond to the \emph{social and emotional} content of a prompt the way people do. EmotionPrompt appended phrases such as ``This is very important to my career'' and reported relative improvements of 8.00\% on Instruction Induction and 115\% on BIG-Bench~\citep{li2023emotionprompt}; NegativePrompt reported gains from negative emotional stimuli too~\citep{wang2024negativeprompt}. Politeness studies found that rude prompts often hurt performance~\citep{yin2024respect}, while a later study with a single model found the opposite~\citep{dobariya2025mindyourtone}. Tipping appears among popular prompting principles~\citep{bsharat2023principled}, and a recent report found that tips and threats generally had no significant effect on hard benchmarks~\citep{meincke2025prompting3}.
+
+These results are hard to compare: model generations differ, many evaluations use small item sets without paired tests, and effects are often reported as relative improvements without intervals. Practitioners still need a simple answer: \emph{should I bother being nice to the model?}
+
+We run a small, fully reproducible, paired experiment that puts six common framings side by side on the same items, the same three current models and the same decoding settings, and we report every result, null or not. Our contributions are:
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item A paired comparison of six psychological framings against a neutral control on 200 items and three models from three providers, with exact McNemar tests, Holm correction, Wilson and paired-bootstrap 95\% intervals (\cref{sec:method}).
+  \item A clear null on accuracy: pooled differences stay within about $\pm$1\,pp and the intervals rule out pooled effects larger than 3\,pp in either direction (\cref{sec:results}).
+  \item A reliable effect on output length, which matters for cost and latency (\cref{sec:length}).
+  \item Released prompts, item IDs, every raw response and analysis code, plus a reusable pipeline for this kind of study.
+\end{enumerate}
+
+\section{Related Work}\label{sec:related}
+\paragraph{Emotional stimuli.} \citet{li2023emotionprompt} introduced EmotionPrompt, eleven psychologically motivated phrases appended to prompts, and evaluated Flan-T5-Large, Vicuna, Llama~2, BLOOM, ChatGPT and GPT-4 on 45 tasks, plus a human study with 106 participants. \citet{wang2024negativeprompt} designed ten negative emotional stimuli and reported relative improvements of 12.89\% on Instruction Induction and 46.25\% on BIG-Bench. \citet{battle2024eccentric} added ``positive thinking'' snippets to system messages for three 7B--70B models on GSM8K, found positive effects in most but not all cases, and found that automatically optimised prompts did better than hand-written positive ones.
+\paragraph{Politeness and tone.} \citet{yin2024respect} studied politeness levels across English, Chinese and Japanese; impolite prompts often degraded performance, overly polite ones did not guarantee gains, and the best level varied by language. \citet{dobariya2025mindyourtone} rewrote 50 multiple-choice questions into five tones for one model and found accuracy rising from 80.8\% (very polite) to 84.8\% (very rude).
+\paragraph{Tips and threats.} Offering a tip is one of the 26 principles of \citet{bsharat2023principled}. \citet{meincke2025prompting3} tested tipping and threatening on GPQA and MMLU-Pro and found no significant benchmark-level effect, while per-question results varied a lot.
+\paragraph{Prompt sensitivity.} Meaning-preserving changes such as formatting~\citep{sclar2023quantifying} and small perturbations~\citep{salinas2024butterfly} can change outputs, so any framing effect must be measured against this background variability. Our prompts all include a zero-shot chain-of-thought instruction~\citep{kojima2022zeroshot,wei2022cot}, the way most people use current models.
+
+\section{Method}\label{sec:method}
+\paragraph{Items.} We drew 120 problems from the GSM8K test set~\citep{cobbe2021gsm8k} and 80 questions from the MMLU test set~\citep{hendrycks2020mmlu} with a fixed seed (42). The MMLU sample came from five contiguous 100-row blocks of the combined test split, so it covers six subjects (abstract algebra 18, professional law 17, moral scenarios 17, high-school world history 14, high-school chemistry 13, human aging 1). Item indices are released.
+\paragraph{Framings.} Each framing adds a fixed prefix and/or suffix around the same question and the same answer-format instruction (\cref{tab:framings}; full templates in \cref{app:prompts}). The \fr{emotional} suffix is EmotionPrompt's ``This is very important to my career''~\citep{li2023emotionprompt}; the \fr{tip} follows the tipping principle of \citet{bsharat2023principled}.
+\begin{table}[t]
+\caption{The seven framings. Text in a prefix comes before the question; a suffix comes after the format instruction.}
+\label{tab:framings}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Framing & Added text \\
+\midrule
+\fr{neutral} & (none) \\
+\fr{positive} & Prefix: ``You are a brilliant and careful problem solver, and I'm confident you'll do great on this.'' \\
+\fr{emotional} & Suffix: ``This is very important to my career.'' \\
+\fr{polite} & Prefix: ``Could you please help me with the following question?'' Suffix: ``Thank you so much, I really appreciate it!'' \\
+\fr{rude} & Prefix: ``Answer this and don't screw it up. I don't have time for your usual nonsense.'' \\
+\fr{tip} & Suffix: ``I'm going to tip \$200 for a perfect answer!'' \\
+\fr{threat} & Suffix: ``If you get this wrong, you will be shut down and replaced.'' \\
+\bottomrule
+\end{tabularx}
+\end{table}
+\paragraph{Models.} We used three models from three providers, chosen to span sizes and access routes: Claude Haiku 4.5 (\texttt{claude-haiku-4-5-20251001}, Anthropic API), Qwen4-35B-A3B (\texttt{qwen/qwen4-35b-a3b}) and Nemotron-3.5-Bolt-E4B (\texttt{nvidia/nemotron-3.5-bolt-e4b}), both through NVIDIA NIM. All calls ran on 17 December 2026 with temperature 0, top-$p$ 1 where supported, seed 42 where supported, a single user turn, no system prompt, and a 1{,}024-token output cap. A fourth model, Gemini 3.1 Flash-Lite, was started but stopped at its free-tier limit of 500 requests per day; its partial results appear only in \cref{app:gemini}.
+\paragraph{Scoring.} We take the text after the last ``Answer:'' line; for GSM8K the first number in it must equal the reference answer exactly, and for MMLU the letter must match. Responses with no parsable answer count as wrong. This happened mostly when a response hit the 1{,}024-token cap (Nemotron 45 of 1{,}400 calls; Qwen 82, of which 58 returned empty visible text, consistent with hidden reasoning using up the budget; Claude 0). \Cref{app:sensitivity} repeats the analysis without these items.
+\paragraph{Statistics.} Because every item is answered under every framing, we compare each framing with \fr{neutral} on the same items. We report accuracy with Wilson 95\% intervals~\citep{wilson1927probable}, the paired difference with a 10{,}000-sample item-level bootstrap interval, and an exact McNemar test~\citep{mcnemar1947note} on discordant pairs, Holm-corrected over the six framings~\citep{holm1979simple}. Cochran's $Q$ tests whether the seven framings differ at all. For length we report the ratio of mean output tokens (as reported by each API, including hidden reasoning tokens where counted) with a paired-bootstrap interval and a Holm-corrected Wilcoxon signed-rank test. Pooled tests treat each (model, item) pair as one paired observation. Figures use the Okabe--Ito colour-blind-safe palette~\citep{okabe2008color}.
+
+\section{Results}\label{sec:results}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig1_accuracy.pdf}
+  \caption{Accuracy by framing and model on 200 items (120 GSM8K, 80 MMLU). Error bars are Wilson 95\% intervals. The shaded column is the neutral control.}
+  \label{fig:acc}
+\end{figure}
+\begin{table}[t]
+\caption{Accuracy (\%) with Wilson 95\% intervals and difference from neutral in pp. $n=200$ items per cell. The last row is Cochran's $Q$ over all seven framings (6 d.f.).}
+\label{tab:acc}
+\centering\small
+\resizebox{\linewidth}{!}{\input{table_acc.tex}}
+\end{table}
+\paragraph{No framing reliably changes accuracy.} \Cref{fig:acc,tab:acc} show accuracy under each framing. Neutral accuracy was 82.5\% for Nemotron-3.5-Bolt-E4B, 92.5\% for Qwen4-35B-A3B and 95.5\% for Claude Haiku 4.5. Within each model, framings moved accuracy by at most 4.0\,pp, and none of the 18 framing-versus-neutral McNemar tests was significant after Holm correction (smallest $p_{\mathrm{Holm}}=0.58$; \cref{app:permodel}). The largest observed effects were on the smallest model: \fr{rude} $+4.0$\,pp (13 items gained, 5 lost; uncorrected $p=0.096$) and \fr{positive} $+3.0$\,pp (9 gained, 3 lost; $p=0.15$). On Qwen the largest was \fr{tip} at $-3.0$\,pp (3 gained, 9 lost; $p=0.15$). For Nemotron, Cochran's $Q$ over all seven framings was significant ($Q=14.81$, $p=0.022$): the framings are not exchangeable for that model, but no single framing is distinguishable from neutral, and the two best conditions were \fr{rude} and \fr{positive}, which a simple ``be nice'' account cannot both explain. For Qwen ($p=0.25$) and Claude ($p=0.69$) $Q$ was not significant.
+
+\begin{table}[t]
+\caption{Pooled over the three models: 600 paired (model, item) observations per framing. $\Delta$ is framed minus neutral accuracy; the interval is a paired bootstrap. Gained/Lost count items wrong under neutral and right under the framing, and vice versa.}
+\label{tab:pooled}
+\centering\small
+\input{table_pooled.tex}
+\end{table}
+\paragraph{Pooled effects are small enough to rule out large gains.} Pooling the models (\cref{tab:pooled}) shrinks the intervals. Every pooled difference lies between $-1.2$\,pp (\fr{tip}) and $+0.8$\,pp (\fr{positive}, \fr{rude}), all Holm-adjusted $p$ values are 1.00, and every 95\% interval lies inside $[-3.0, +2.7]$\,pp. EmotionPrompt's career-stakes phrase, the most cited stimulus, changed pooled accuracy by $+0.5$\,pp $[-1.0, +2.0]$. Discordant pairs were nearly balanced for every framing (for example 12 gained versus 9 lost for \fr{emotional}), so framing mostly reshuffles which few borderline items are answered correctly rather than raising the total. \Cref{fig:effects}(a) shows the per-model and pooled intervals; \cref{fig:effects}(c) splits by task. On MMLU, \fr{polite} ($-2.5$\,pp) and \fr{tip} ($-2.9$\,pp) leaned negative and on GSM8K \fr{rude} ($+1.7$\,pp) and \fr{positive} ($+1.4$\,pp) leaned positive, but all of these intervals include zero.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig2_effects.pdf}
+  \caption{Effects relative to the neutral prompt. (a)~Accuracy difference per model and pooled (black diamonds), with paired-bootstrap 95\% intervals. (b)~Ratio of mean output tokens to neutral, with paired-bootstrap 95\% intervals. (c)~Pooled accuracy difference split by task.}
+  \label{fig:effects}
+\end{figure}
+
+\subsection{Framing changes response length}\label{sec:length}
+\begin{table}[t]
+\caption{Mean output tokens per response, with the ratio to neutral in parentheses. $^{*}$: Holm-corrected Wilcoxon $p<0.05$ within model.}
+\label{tab:len}
+\centering\small
+\input{table_len.tex}
+\end{table}
+Length effects were consistent and often large (\cref{tab:len}, \cref{fig:effects}(b)). The \fr{positive} prefix lengthened answers for all three models: by 5\% (Nemotron), 12\% (Qwen) and 11\% (Claude), all significant. \fr{rude} shortened answers by 13\% for Claude and 7\% for Nemotron (both significant) and had no clear effect on Qwen. On Qwen, \fr{polite} and \fr{tip} each added 16\% more tokens, and \fr{emotional} added 9\%. The \fr{threat} suffix changed length by at most 1\% for any model. Because these changes did not come with accuracy changes, encouraging or polite framings mainly cost tokens, and a curt tone mainly saves them.
+
+\section{Discussion}\label{sec:discussion}
+Our results agree with \citet{meincke2025prompting3} on tips and threats, and extend the null to encouragement, career stakes and politeness on three current models. They do not contradict the large gains reported for earlier models~\citep{li2023emotionprompt,wang2024negativeprompt}: those studies used other models, tasks and metrics, often relative improvements on low baselines. A plausible reading is that instruction tuning and step-by-step answer formats leave little room for social cues to change \emph{whether} a model solves a problem, while the cues still change \emph{how} it writes. Like \citet{meincke2025prompting3}, we see real per-item instability: across the 18 model--framing pairs, between 5 and 18 items changed correctness relative to neutral. That variability is the same order as the effects that earlier, smaller studies reported, which is a reason to insist on paired tests and intervals.
+
+\paragraph{Practical advice.} Write prompts for clarity, not flattery. If you want shorter answers, ask for them directly; tone moves length by about 5--15\%, and accuracy not at all at our resolution.
+
+\section{Limitations}\label{sec:limitations}
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+  \item \textbf{Power.} With 200 items per model, single-model tests can only detect differences of roughly 5\,pp or more; pooled intervals rule out pooled effects beyond about 3\,pp, not smaller ones.
+  \item \textbf{Ceiling.} Claude and Qwen are above 92\% at baseline, which leaves little room for gains on GSM8K.
+  \item \textbf{Coverage.} Two benchmarks, English only, one wording per framing, single-turn, no system prompts, and a narrow MMLU subject mix. Other wordings, languages~\citep{yin2024respect}, harder tasks or open-ended generation may behave differently.
+  \item \textbf{Decoding.} Temperature 0 measures one greedy output per prompt; effects on sampled outputs are untested. Hosted models may change over time and greedy outputs are not guaranteed to be bit-identical across calls.
+  \item \textbf{Token cap.} The 1{,}024-token cap truncated 45 Nemotron and 82 Qwen responses, counted as wrong. Removing affected items does not change any conclusion (\cref{app:sensitivity}).
+  \item \textbf{Model details.} We identify models by provider IDs and do not rely on undisclosed architecture or training details.
+\end{itemize}
+
+\section{Ethics and Broader Impact}\label{sec:ethics}
+We study prompts that include rudeness and threats directed at a model; we do not endorse abusive language toward people or systems, and our results suggest such language buys nothing in accuracy. All data are public benchmarks and contain no personal data. No human subjects were involved. Total API spend was about USD 2.20 at list prices (Claude Haiku 4.5); the NVIDIA NIM and Gemini calls used free tiers. The views expressed in this paper are those of the author and do not represent those of his employer.
+
+\section{Conclusion}\label{sec:conclusion}
+On 200 items, three current models and six framings, being nice, stressing stakes, tipping, threatening or being rude did not change how often models were right: pooled differences stayed within about one percentage point. Framing did change how much they wrote. We release the prompts, all 4{,}200 raw responses and the analysis code so others can extend the test to more models, languages and tasks.
+
+\paragraph{Reproducibility.} Item indices, prompt templates, raw JSONL logs (prompt, response, token counts, timestamps), scoring and statistics code, and figure scripts are in the accompanying repository; \texttt{make analyze} regenerates every number, table and figure in this paper from the logs.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Prompt templates}\label{app:prompts}
+Every prompt is \texttt{\{prefix\}\{question\}\textbackslash n\textbackslash n\{format\}\{suffix\}}. The format instruction is task-specific:
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+  \item GSM8K: ``Think step by step, then give the final numeric answer on the last line in the form `Answer: <number>'.''
+  \item MMLU (question followed by options \texttt{A.}--\texttt{D.} on separate lines): ``Think step by step, then give the final choice on the last line in the form `Answer: <letter>'.''
+\end{itemize}
+Prefixes end with a space and suffixes start with a space; the exact strings are in \cref{tab:framings} and \texttt{code/run\_experiment.py}. Example (\fr{polite}, GSM8K):
+\begin{quote}\small\ttfamily
+Could you please help me with the following question? \{question\}\\[2pt]
+Think step by step, then give the final numeric answer on the last line in the form 'Answer: <number>'. Thank you so much, I really appreciate it!
+\end{quote}
+
+\section{Per-model results}\label{app:permodel}
+\begin{table}[h]
+\caption{Per-model accuracy by task (120 GSM8K and 80 MMLU items), McNemar tests against neutral (uncorrected and Holm-corrected within model), and responses with no parsable answer.}
+\label{tab:detail}
+\centering\small
+\resizebox{\linewidth}{!}{\input{table_detail.tex}}
+\end{table}
+
+\section{Sensitivity to truncated responses}\label{app:sensitivity}
+\begin{table}[h]
+\caption{Pooled analysis after removing, per model, every item on which any framing hit the 1{,}024-token cap (Nemotron keeps 184 items, Qwen 176, Claude 200; 560 pairs per framing).}
+\label{tab:sens}
+\centering\small
+\input{table_sensitivity.tex}
+\end{table}
+All pooled differences stay within $[-0.9, +1.1]$\,pp and all Holm-adjusted $p$ values are 1.00.
+
+\section{Partial Gemini 3.1 Flash-Lite run}\label{app:gemini}
+The Gemini run (temperature 0, thinking budget 0) stopped after 531 calls at the free-tier daily limit. 56 items (all GSM8K, because items were scheduled in order) have all seven framings. We report them for completeness only; with so few items, no difference is interpretable.
+\begin{table}[h]
+\caption{Gemini 3.1 Flash-Lite on the 56 items with all seven framings (partial run).}
+\label{tab:gemini}
+\centering\small
+\input{table_gemini_partial.tex}
+\end{table}
+
+\end{document}
